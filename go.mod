@@ -5,10 +5,10 @@ go 1.26.0
 require (
 	github.com/Songmu/prompter v1.0.0
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.26
+	github.com/aws/aws-sdk-go-v2/config v1.33.27
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.51.3
 	github.com/aws/aws-sdk-go-v2/service/ssm v1.84.3
-	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0
+	github.com/aws/aws-sdk-go-v2/service/sts v1.55.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/google/go-cmp v0.7.0
 	github.com/google/go-github/v93 v93.0.0
@@ -16,7 +16,7 @@ require (
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.7 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.8 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.12 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.15 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.15 // indirect
